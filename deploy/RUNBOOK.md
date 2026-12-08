@@ -1,6 +1,7 @@
 # Deploy runbook (RFC-001 §9 / §10-M6)
 
-Target host: **192.168.1.173**. ⚠ CONFIRM BEFORE DEPLOY: settle the `.73` vs
+Target host: **192.168.1.183** (bus moved off .173; no nginx on :80 yet —
+the server is reached directly at :8700). ⚠ CONFIRM BEFORE DEPLOY: settle the `.73` vs
 `.173` ambiguity with don before touching a box (card t_143e3280).
 Layout assumed below: Ubuntu-family with a **system** systemd unit and a
 `comms` system user.

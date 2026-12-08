@@ -19,7 +19,7 @@ services:
     ports:
       - "127.0.0.1:8700:8700"   # host nginx terminates; use "8700:8700" for direct
     environment:
-      COMMS_ORIGIN: ${COMMS_ORIGIN:-http://192.168.1.173}
+      COMMS_ORIGIN: ${COMMS_ORIGIN:-http://192.168.1.183:8700}
       COMMS_INSECURE_COOKIE: ${COMMS_INSECURE_COOKIE:-1}   # LAN http only
       COMMS_TRUST_PROXY: ${COMMS_TRUST_PROXY:-1}           # nginx ⇒ rightmost XFF for §9 buckets
     volumes:
